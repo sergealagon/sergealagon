@@ -6,6 +6,7 @@
 - I work mostly with C, Objective C, C++, C#, Swift, JavaScript, and a bit of arm assembly.
 - Sometimes I like to play with Rust and Go
 - I do love working with electronics as a hobby too
+- I used to do 3D modeling in Blender, as well as Unreal Engine
 
 - Discord server: https://discord.gg/E9h5KSpqXJ
 
